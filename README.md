@@ -28,11 +28,11 @@ il seguente diagramma ER.
 -----
 
 ## Materiale Fornito
-Il repository Soluzione_Esame_15-09-2026 è organizzato con la struttura ad albero mostrata di seguito e contiene tutto il necessario 
+Il repository Esame_15-09-2026 è organizzato con la struttura ad albero mostrata di seguito e contiene tutto il necessario 
 per svolgere l'esame:
 
 ```code
-Soluzione_Esame_15-09-2026/
+Esame_15-09-2026/
 ├── database/
 │   ├── __init__.py
 |   ├── connector.cnf 
