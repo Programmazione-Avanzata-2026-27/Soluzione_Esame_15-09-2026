@@ -1,4 +1,4 @@
-# Esame - 15/09/2026
+# Soluzione Esame - 15/09/2026
 
 #### La traccia dell'esame è disponibile al link https://github.com/Programmazione-Avanzata-2025-26/Esame_15-09-2026
 **NOTA BENE**: Le versioni dei pacchetti utilizzate non corrispondono a quelle adottate nel corrente anno accademico. Potrebbe pertanto essere necessario apportare alcune modifiche al codice per garantirne il corretto funzionamento con le versioni più recenti.
